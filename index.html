@@ -1,0 +1,441 @@
+<!doctype html> 
+<html lang="en"> 
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daily Journal - Student Life</title>
+
+    <!-- Favicon Website -->
+    <link rel="icon" href="https://img.pikbest.com/png-images/20240821/simple-modern-book-logo-vector_10745589.png!sw800" />
+
+    <!-- Bootstrap CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAV BEGIN: Menu Navigasi Top Bar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Daily Journal</a>
+        
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-dark">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#article">Article</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <!-- Menu Schedule & Profile -->
+            <li class="nav-item">
+              <a class="nav-link" href="#schedule">Schedule</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#profile">Profile</a>
+            </li>
+            <!-- MENU LOGIN (BARU DITAMBAHKAN) -->
+            <li class="nav-item">
+              <a class="nav-link" href="login.php" target="_blank">Login</a>
+            </li>
+            <!-- TOMBOL THEME SWITCHER (DARK & LIGHT) -->
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <button id="dark" class="btn btn-dark" title="Dark Mode">
+                <i class="bi bi-moon-stars-fill"></i>
+              </button>
+              <button id="light" class="btn btn-danger" title="Light Mode">
+                <i class="bi bi-brightness-high-fill"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- NAV END -->
+
+    <!-- HERO BEGIN -->
+    <section id="hero" class="text-center p-5 bg-danger-subtle text-sm-start">
+      <div class="container">
+        <div class="row d-sm-flex flex-sm-row-reverse align-items-center">
+          <div class="col-sm-6 text-center text-sm-end">
+            <img src="https://picsum.photos/id/24/600/800" class="img-fluid rounded shadow-sm" style="max-width: 280px;" alt="Banner" />
+          </div>
+          <div class="col-sm-6">
+            <h1 class="fw-bold display-4">
+              Create Memories, Save Memories, Everyday
+            </h1>
+            <h4 class="lead display-6 fs-4">
+              Mencatat semua perjalanan kuliah dan kegiatan di ruang kelas.
+            </h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- HERO END -->
+
+    <!-- ARTICLE BEGIN -->
+    <section id="article" class="text-center p-5">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">article</h1>
+        <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500" class="card-img-top" alt="Suasana Kelas Pagi" />
+              <div class="card-body">
+                <h5 class="card-title">Perkuliahan Pagi Hari</h5>
+                <p class="card-text">
+                  Datang lebih awal ke ruang kelas untuk menyiapkan materi kuliah dan menyedot semangat belajar bersama teman-teman.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 10 mins ago</small>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500" class="card-img-top" alt="Diskusi Kelompok" />
+              <div class="card-body">
+                <h5 class="card-title">Diskusi Kelompok di Kelas</h5>
+                <p class="card-text">
+                  Mengerjakan tugas kelompok dan bertukar ide di dalam kelas untuk menyelesaikan proyek perkuliahan secara efisien.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 30 mins ago</small>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=500" class="card-img-top" alt="Belajar di Perpustakaan" />
+              <div class="card-body">
+                <h5 class="card-title">Belajar di Perpustakaan Kampus</h5>
+                <p class="card-text">
+                  Meluangkan waktu jeda kuliah di perpustakaan untuk membaca referensi buku dan menyusun catatan materi.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-body-secondary">Last updated 1 hour ago</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ARTICLE END -->
+
+    <!-- GALLERY BEGIN -->
+    <section id="gallery" class="text-center p-5 bg-danger-subtle">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">gallery</h1>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="https://picsum.photos/id/20/1000/500" class="d-block w-100 rounded" alt="Suasana Belajar" />
+            </div>
+            <div class="carousel-item">
+              <img src="https://picsum.photos/id/24/1000/500" class="d-block w-100 rounded" alt="Buku Perkuliahan" />
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- GALLERY END -->
+
+    <!-- SECTION SCHEDULE START -->
+    <section id="schedule" class="text-center p-5">
+      <div class="container">
+        <h1 class="fw-bold display-4 pb-3">Jadwal Kuliah & Kegiatan Mahasiswa</h1>     
+        <!-- row-cols-1 = 1 kolom di HP (<768px), row-cols-md-4 = 4 kolom di Laptop (>=768px) -->
+        <div class="row row-cols-1 row-cols-md-4 g-4 justify-content-center align-items-start">
+          
+          <!-- Hari Senin -->
+          <div class="col">
+            <div class="card border-primary">
+              <div class="card-header bg-primary text-white fw-bold">Senin</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">09:30 - 12:00</p>
+                <p class="card-text mb-0">Sistem Operasi</p>
+                <small class="text-body-secondary">Ruang H.5.11</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Selasa -->
+          <div class="col">
+            <div class="card h-100 border-success">
+              <div class="card-header bg-success text-white fw-bold">Selasa</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">09:30 - 12:00</p>
+                <p class="card-text mb-0">Sistem Informasi</p>
+                <small class="text-body-secondary">Ruang Online</small>
+                
+                <hr>
+                
+                <p class="mb-1 fw-bold">12:30 - 14:10</p>
+                <p class="card-text mb-0">Basis Data</p>
+                <small class="text-body-secondary">Ruang H.5.14</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Rabu -->
+          <div class="col">
+            <div class="card border-danger">
+              <div class="card-header bg-danger text-white fw-bold">Rabu</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">14:10 - 15:50</p>
+                <p class="card-text mb-0">Pemrograman Berbasis Web</p>
+                <small class="text-body-secondary">Ruang D.2.K</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Kamis -->
+          <div class="col">
+            <div class="card h-100 border-warning">
+              <div class="card-header bg-warning text-dark fw-bold">Kamis</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">09:30 - 12:00</p>
+                <p class="card-text mb-0">Logika Informatika</p>
+                <small class="text-body-secondary">Ruang H.3.1</small>
+                
+                <hr>
+                
+                <p class="mb-1 fw-bold">16:20 - 18:00</p>
+                <p class="card-text mb-0">Basis Data</p>
+                <small class="text-body-secondary">Ruang D.3.M</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Jumat -->
+          <div class="col">
+            <div class="card border-info">
+              <div class="card-header bg-info text-white fw-bold">Jumat</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">09:30 - 12:00</p>
+                <p class="card-text mb-0">Probabilitas dan Statistik</p>
+                <small class="text-body-secondary">Ruang H.3.1</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Sabtu -->
+          <div class="col">
+            <div class="card border-secondary">
+              <div class="card-header bg-secondary text-white fw-bold">Sabtu</div>
+              <div class="card-body">
+                <p class="mb-1 fw-bold">08:00 - 10:00</p>
+                <p class="card-text mb-0">Kursus Sistem Analys</p>
+                <small class="text-body-secondary">Online</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hari Minggu -->
+          <div class="col">
+            <div class="card border-dark">
+              <div class="card-header bg-dark text-white fw-bold">Minggu</div>
+              <div class="card-body">
+                <p class="text-body-secondary my-2 text-center">Tidak Ada Jadwal</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- SECTION SCHEDULE END -->
+
+    <!-- SECTION PROFILE START -->
+    <section id="profile" class="p-5 bg-danger-subtle">
+      <div class="container">
+        <h1 class="fw-bold display-4 text-center pb-4">Profil Mahasiswa</h1>
+        
+        <!-- Grid Responsif: Di HP (<768px) menumpuk ke bawah, di Laptop (>=768px) gambar kiri & card kanan -->
+        <div class="row align-items-center justify-content-center">
+          
+          <!-- Foto Profil Bulat -->
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <img 
+              src="https://mahasiswa.dinus.ac.id/images/foto/A/A11/2025/A11.2025.16406.jpg" 
+              class="rounded-circle img-fluid shadow border border-3 border-white" 
+              style="width: 220px; height: 220px; object-fit: cover;" 
+              alt="Foto Profil Mahasiswa" 
+            />
+          </div>
+
+          <!-- Card Data Diri Berbentuk Tabel -->
+          <div class="col-md-6">
+            <div class="card shadow-sm border-0">
+              <div class="card-body p-4">
+                <h3 class="fw-bold text-center mb-1">Al Gustiana Intan Nurhamidah</h3>
+                <p class="text-body-secondary text-center mb-3">Mahasiswa Fakultas Ilmu Komputer</p>
+                
+                <table class="table table-borderless mb-0">
+                  <tbody>
+                    <tr>
+                      <th scope="row" style="width: 130px;">NIM</th>
+                      <td>: A11.2025.16406</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Program Studi</th>
+                      <td>: Teknik Informatika</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Email</th>
+                      <td>: intan@mhs.dinus.ac.id</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Telepon</th>
+                      <td>: +62 813 2876 1350</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Alamat</th>
+                      <td>: Jl. Imam Bonjol No. 207, Semarang</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- SECTION PROFILE END -->
+
+    <!-- FOOTER BEGIN -->
+    <footer class="text-center p-5">
+      <div>
+        <a href="#"><i class="bi bi-instagram h2 p-2 text-dark footer-icon"></i></a>
+        <a href="#"><i class="bi bi-twitter h2 p-2 text-dark footer-icon"></i></a>
+        <a href="#"><i class="bi bi-whatsapp h2 p-2 text-dark footer-icon"></i></a>
+      </div>
+      <div>Al Gustiana Intan Nurhamidah © 2026</div>
+    </footer>
+    <!-- FOOTER END -->
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT THEME SWITCHER (MANIPULASI CSS) -->
+    <script type="text/javascript">
+      const darkBtn = document.getElementById("dark");
+      const lightBtn = document.getElementById("light");
+
+      const hero = document.getElementById("hero");
+      const article = document.getElementById("article");
+      const gallery = document.getElementById("gallery");
+      const schedule = document.getElementById("schedule");
+      const profile = document.getElementById("profile");
+      const footer = document.querySelector("footer");
+      const cards = document.querySelectorAll(".card");
+      const tables = document.querySelectorAll(".table");
+      const footerIcons = document.querySelectorAll(".footer-icon");
+
+      // Event ketika tombol Dark (bulan) diklik
+      darkBtn.onclick = function () {
+        // Ubah background section menjadi gelap & teks terang
+        hero.classList.remove("bg-danger-subtle");
+        hero.classList.add("bg-secondary", "text-white");
+
+        article.classList.add("bg-dark", "text-white");
+
+        gallery.classList.remove("bg-danger-subtle");
+        gallery.classList.add("bg-secondary", "text-white");
+
+        schedule.classList.add("bg-dark", "text-white");
+
+        profile.classList.remove("bg-danger-subtle");
+        profile.classList.add("bg-secondary", "text-white");
+
+        footer.classList.add("bg-dark", "text-white");
+
+        // Ubah semua card menjadi gelap
+        cards.forEach((card) => {
+          card.classList.add("bg-secondary", "text-white");
+        });
+
+        // Ubah tabel di profil menjadi dark mode
+        tables.forEach((table) => {
+          table.classList.add("table-dark");
+        });
+
+        // Ubah warna icon footer menjadi putih
+        footerIcons.forEach((icon) => {
+          icon.classList.remove("text-dark");
+          icon.classList.add("text-white");
+        });
+      };
+
+      // Event ketika tombol Light (matahari) diklik
+      lightBtn.onclick = function () {
+        // Kembalikan ke tema default (terang & teks gelap)
+        hero.classList.remove("bg-secondary", "text-white");
+        hero.classList.add("bg-danger-subtle");
+
+        article.classList.remove("bg-dark", "text-white");
+
+        gallery.classList.remove("bg-secondary", "text-white");
+        gallery.classList.add("bg-danger-subtle");
+
+        schedule.classList.remove("bg-dark", "text-white");
+
+        profile.classList.remove("bg-secondary", "text-white");
+        profile.classList.add("bg-danger-subtle");
+
+        footer.classList.remove("bg-dark", "text-white");
+
+        // Kembalikan semua card ke tema terang
+        cards.forEach((card) => {
+          card.classList.remove("bg-secondary", "text-white");
+        });
+
+        // Kembalikan tabel ke default
+        tables.forEach((table) => {
+          table.classList.remove("table-dark");
+        });
+
+        // Kembalikan warna icon footer menjadi hitam
+        footerIcons.forEach((icon) => {
+          icon.classList.remove("text-white");
+          icon.classList.add("text-dark");
+        });
+      };
+    </script>
+  </body>
+</html>
